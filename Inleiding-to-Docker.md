@@ -6,5 +6,5 @@ Images zijn statische sjablonen die containers definiëren en alle nodige bestan
 
 <a target="_blank" href="https://docs.docker.com/guides/get-started/">Dockerfile</a> is een tekstbestand dat stapsgewijze instructies bevat voor het bouwen van Docker-images
 
-<b>Docker Hub</b>: Een centrale repository voor het opslaan, delen en vinden van Docker-images
+<a target="_blank" href="https://hub.docker.com/">Docker Hub</a> is een centrale repository voor het opslaan, delen en vinden van Docker-images
 
