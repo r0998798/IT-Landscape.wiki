@@ -1,6 +1,6 @@
 Docker is een platform om applicaties in containers te verpakken, waardoor ze overal consistent kunnen worden uitgevoerd zonder gedoe
 
-<b>Containers</b>: Isolatie-eenheden waarin applicaties en hun afhankelijkheden worden verpakt voor consistent draaien op verschillende omgevingen
+<a href="https://docs.docker.com/guides/get-started/">Containers</a>: Isolatie-eenheden waarin applicaties en hun afhankelijkheden worden verpakt voor consistent draaien op verschillende omgevingen
 
 <b>Images</b>: Statische sjablonen die containers definiëren en alle nodige bestanden en configuraties bevatten
 
