@@ -1,0 +1,1 @@
+Docker is een platform om applicaties in containers te verpakken, waardoor ze overal consistent kunnen worden uitgevoerd zonder gedoe
