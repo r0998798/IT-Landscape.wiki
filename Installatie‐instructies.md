@@ -1,1 +1,1 @@
-Je kan Docker Desktop downloaden via: <a href="https://docs.docker.com/desktop/">deze link</a>  op macOS, Windows & Linux (Ubuntu, Debian & Fedora)
+Je kan Docker Desktop downloaden via <a href="https://docs.docker.com/desktop/">deze link</a>  op macOS, Windows & Linux (Ubuntu, Debian & Fedora)
