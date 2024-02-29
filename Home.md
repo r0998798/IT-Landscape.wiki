@@ -1,1 +1,10 @@
-Welcome to the IT-Landscape wiki!
+Docker is een platform om applicaties in containers te verpakken, waardoor ze overal consistent kunnen worden uitgevoerd zonder gedoe
+
+<b>Containers</b>: Isolatie-eenheden waarin applicaties en hun afhankelijkheden worden verpakt voor consistent draaien op verschillende omgevingen
+
+<b>Images</b>: Statische sjablonen die containers definiëren en alle nodige bestanden en configuraties bevatten
+
+<b>Dockerfile</b>: Een tekstbestand dat stapsgewijze instructies bevat voor het bouwen van Docker-images
+
+<b>Docker Hub</b>: Een centrale repository voor het opslaan, delen en vinden van Docker-images
+
