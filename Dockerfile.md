@@ -1,0 +1,1 @@
+Een Dockerfile is een tekstbestand dat de stappen definieert voor het bouwen van een Docker-image, waardoor een consistente en reproduceerbare manier wordt geboden om applicaties te distribueren en uit te voeren met behulp van Docker-containers.
