@@ -1,5 +1,5 @@
 <strong>Relationele DB</strong> = een database die is gestructureerd is door middle van tabellen en verbindingen tussen rows.<br>
-<strong>NOSQL</strong> = niet opgebouwd zoals sql maar op een andere apparte manieren zoals de volgende modellen;<br>
+<strong>NOSQL</strong> = niet opgebouwd zoals sql maar op een andere apparte manieren zoals de volgende modellen;
 <ul>
 <li>Key-Value DB = een database opgebouwd door middle van een key en een bijbehorende value.<br></li>
 <li>In Memory DB = een database die wordt gehost op het ram geheugen, zodat deze sneller reageert dan op een ssd of hdd.<br></li>
