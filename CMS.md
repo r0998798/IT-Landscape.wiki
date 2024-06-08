@@ -4,35 +4,34 @@ Ik heb voor WordPress gekozen omdat het makkelijk te gebruiken is en er een onli
 1.	Maak een mapje aan waar het project in zal worden opgeslagen
 2.	Maak een docker-compose.yml bestand aan
 [Meer info](https://hub.docker.com/_/wordpress )
-`version: '3.1'
+`version: '3.1'`
 
-services:
+`services:`
 
-  wordpress:
-    image: wordpress
-    restart: always
-    ports:
-      - 8080:80
-    environment:
-      WORDPRESS_DB_HOST: db
-      WORDPRESS_DB_USER: exampleuser
-      WORDPRESS_DB_PASSWORD: examplepass
-      WORDPRESS_DB_NAME: exampledb
-    volumes:
-      - wordpress:/var/www/html
+  `wordpress:`
+    `image: wordpress`
+    `restart: always`
+    `ports:`
+      `- 8080:80`
+    `environment:`
+      `WORDPRESS_DB_HOST: db`
+      `WORDPRESS_DB_USER: exampleuser`
+      `WORDPRESS_DB_PASSWORD: examplepass`
+      `WORDPRESS_DB_NAME: exampledb`
+    `volumes:`
+      `- wordpress:/var/www/html`
 
-  db:
-    image: mysql:8.0
-    restart: always
-    environment:
-      MYSQL_DATABASE: exampledb
-      MYSQL_USER: exampleuser
-      MYSQL_PASSWORD: examplepass
-      MYSQL_RANDOM_ROOT_PASSWORD: '1'
-    volumes:
-      - db:/var/lib/mysql
+  `db:`
+    `image: mysql:8.0`
+    `restart: always`
+    `environment:`
+      `MYSQL_DATABASE: exampledb`
+      `MYSQL_USER: exampleuser`
+      `MYSQL_PASSWORD: examplepass`
+      `MYSQL_RANDOM_ROOT_PASSWORD: '1'`
+    `volumes:`
+      `- db:/var/lib/mysql`
 
-volumes:
-  wordpress:
-  db:
-`
+`volumes:`
+  `wordpress:`
+  `db:`
