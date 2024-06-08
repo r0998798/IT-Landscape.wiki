@@ -48,4 +48,8 @@ Vanuit de rootfolder van dit project (_waar de docker-compose.yml bestand staat_
 * `docker-compose up` zorgt er voor dat alle services in het docker-compose.yml bestand worden opgestart.
 * `-d` zorgt er voor dat de commando word uitgevoert in "detached mode", wat wilt zeggen dat hij dit in de achtergrond doet.
 ![image](https://github.com/r0998798/IT-Landscape/assets/159929811/5db53e3d-c8d0-4672-8e0a-17b9cc484a6a)
-## Inloggen op de MongoDB
+## Beheren van de MongoDB
+![image](https://github.com/r0998798/IT-Landscape/assets/159929811/79526b03-b5a7-434b-a325-681d4ecef978)
+Via de link in de "Port(s)" kolom kan je de Mongo Express pagina openen.
+![image](https://github.com/r0998798/IT-Landscape/assets/159929811/851f9eff-9419-4fa1-a1cd-fe3f7e920a6a)
+Hier zijn al 3 databases aanwezig. Voor een nieuwe database aan te maken drukken we hier op de blauwe knop "Create Database"
