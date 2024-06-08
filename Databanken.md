@@ -8,10 +8,9 @@
 </ul>
 
 **Consistency**<br>
-<ul>
-<li><strong>Eventual </strong>= zorgt ervoor dat de gebruiker sneller een antworod terug krijgt van de server door het asyncroon op te vragen van gegevens.</li>
-<li><strong>Strong</strong> = zorgt er voor dat de gebruiker het meest recente terugkrijgt van de server. Dit wordt standard gebruikt bij SQL Server Management Studio.</li>
-</ul>
+
+<strong>Eventual </strong>= zorgt ervoor dat de gebruiker sneller een antworod terug krijgt van de server door het asyncroon op te vragen van gegevens.</li>
+<strong>Strong</strong> = zorgt er voor dat de gebruiker het meest recente terugkrijgt van de server. Dit wordt standard gebruikt bij SQL Server Management Studio.
 
 -
 <strong></strong>Normalisation </strong>vs **denormalization**<br>
