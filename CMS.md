@@ -43,6 +43,8 @@ volumes:
 Vanuit de rootfolder van dit project (_waar de docker-compose.yml bestand staat_), moet je in het opdrachtprompt de commando `docker-compose up -d` uitvoeren.
 * `docker-compose up` zorgt er voor dat alle services in het docker-compose.yml bestand worden opgestart.
 * `-d` zorgt er voor dat de commando word uitgevoert in "detached mode", wat wilt zeggen dat hij dit in de achtergrond doet.
-
-
 ![image](https://github.com/r0998798/IT-Landscape/assets/159929811/671ad1b5-479f-41aa-876d-3bca6e3ca1ac)
+
+
+## Wordpress website openen
+Om de website te openen, moet je de localhost openen via de poort die werd toegewezen in de docker-compose.yml bestand, in dit voorbeeld maken we gebruik van 8080. Dit schrijven we dan als [localhost:8080](localhost:8080)
