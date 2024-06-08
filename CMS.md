@@ -39,4 +39,6 @@ volumes:
   db:
 ```
 ## Container runnen
-Door in de rootfolder te gaan van dit project (_waar de docker-compose.yml bestand staat_)
+Vanuit de rootfolder van dit project (_waar de docker-compose.yml bestand staat_), moet je in het opdrachtprompt de commando `docker-compose up -d` uitvoeren.
+`docker-compose up` zorgt er voor dat alle services in het docker-compose.yml bestand worden opgestart
+`-d` zorgt er voor dat de commando word uitgevoert in "detached mode", wat wilt zeggen dat hij dit in de achtergrond doet.
