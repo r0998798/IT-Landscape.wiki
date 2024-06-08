@@ -1,4 +1,5 @@
 ## Gekozen CMS
+![Wordpress](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzAxIzs2yRTPxONA1yBwMZdhkNwlqmIpxFug&s)
 Ik heb voor WordPress gekozen omdat het makkelijk te gebruiken is en er een online veel hulp te vinden is, doordat dit wereldwijd het meest gebruikte CMS is.
 ## Aanmaken docker-compose.yml bestand
 1.	Maak een mapje aan waar het project in zal worden opgeslagen
