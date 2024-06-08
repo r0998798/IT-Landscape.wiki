@@ -20,24 +20,28 @@ _Normalisation is de database instellen om gebruik te maken van een gestructuree
 Maak een mapje aan waar het project in zal worden opgeslagen
 Maak een docker-compose.yml bestand aan [Meer info](https://www.mongodb.com/resources/products/compatibilities/docker)
 ```
-version: '3'
+# Use root/example as user/password credentials
+version: '3.1'
+
 services:
-  myapplication:
-    image: mongodb/mongodb-community-server:6.0-ubi8
+
+  mongo:
+    image: mongo
+    restart: always
     environment:
-      - CONN_STR=mongodb://user:pass@mongodb
-    command: '/bin/bash -c "sleep 5; mongosh $$CONN_STR --eval \"show dbs;\""'
-    depends_on:
-      - mongodb
-  mongodb:
-    image: mongodb/mongodb-community-server:6.0-ubi8
+      MONGO_INITDB_ROOT_USERNAME: root
+      MONGO_INITDB_ROOT_PASSWORD: example
+
+  mongo-express:
+    image: mongo-express
+    restart: always
+    ports:
+      - 8081:8081
     environment:
-      - MONGO_INITDB_ROOT_USERNAME=user
-      - MONGO_INITDB_ROOT_PASSWORD=pass
-    volumes:
-      - type: bind
-        source: ./data
-        target: /data/db
+      ME_CONFIG_MONGODB_ADMINUSERNAME: root
+      ME_CONFIG_MONGODB_ADMINPASSWORD: example
+      ME_CONFIG_MONGODB_URL: mongodb://root:example@mongo:27017/
+      ME_CONFIG_BASICAUTH: false
 ```
 ## Container runnen
 Vanuit de rootfolder van dit project (_waar de docker-compose.yml bestand staat_), moet je in het opdrachtprompt de commando `docker-compose up -d` uitvoeren.
