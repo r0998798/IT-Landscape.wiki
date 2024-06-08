@@ -52,3 +52,4 @@ Vanuit de rootfolder van dit project (_waar de docker-compose.yml bestand staat_
 ![image](https://github.com/r0998798/IT-Landscape/assets/159929811/79526b03-b5a7-434b-a325-681d4ecef978)
 Via de link in de "Port(s)" kolom kan je de Mongo Express pagina openen.
 ![image](https://github.com/r0998798/IT-Landscape/assets/159929811/851f9eff-9419-4fa1-a1cd-fe3f7e920a6a)
+Hier zijn de databanken beschikbaar
