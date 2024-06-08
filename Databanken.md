@@ -18,7 +18,7 @@ _Normalisation is de database instellen om gebruik te maken van een gestructuree
 # Opzetten MongoDB databank
 ## Aanmaken docker-compose.yml bestand
 Maak een mapje aan waar het project in zal worden opgeslagen
-Maak een docker-compose.yml bestand aan [Meer info](https://hub.docker.com/_/mongo)
+Maak een docker-compose.yml bestand aan [Meer info](https://www.mongodb.com/resources/products/compatibilities/docker)
 ```
 version: '3'
 services:
