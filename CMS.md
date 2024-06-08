@@ -56,4 +56,7 @@ Om de website te openen, moet je de localhost openen via de poort die werd toege
 ## Admin dashboard
 Via <a href="http://localhost:8080" target="_blank">localhost:8080</a> log je in met de vooraf ingestelde inloggegevens.
 ![image](https://github.com/r0998798/IT-Landscape/assets/159929811/48ed42c6-1fd4-4e4a-86ed-b8c7ecff7ab4)
+## Kiezen van het thema
+Via 
+![Screenshot 2024-06-08 185729](https://github.com/r0998798/IT-Landscape/assets/159929811/25d2fd33-3b85-4e22-b545-ec5c87b49c2f)
 
