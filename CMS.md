@@ -38,3 +38,5 @@ volumes:
   wordpress:
   db:
 ```
+## Container runnen
+Door in de rootfolder te gaan van dit project (_waar de docker-compose.yml bestand staat_)
