@@ -1,8 +1,9 @@
-## Gekozen CMS
+# Inleiding tot mijn gekozen CMS:
 ![Wordpress](https://i0.wp.com/wordpressfoundation.org/content/uploads/2022/02/WordPress-logotype-wmark.png)<br>
 Ik heb voor WordPress gekozen omdat het makkelijk te gebruiken is en er een online veel hulp te vinden is, doordat dit wereldwijd het meest gebruikte CMS is.
 <br>
 Het is een gebruiksvriendelijke CMS met een groot catalogus voor thema's en eveneens plugins om elementen te implementeren (_zoals een form, inlogmogelijkheid etc._).
+# Opstart-instructies:
 ## Aanmaken docker-compose.yml bestand
 1.	Maak een mapje aan waar het project in zal worden opgeslagen
 2.	Maak een docker-compose.yml bestand aan
