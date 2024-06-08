@@ -58,4 +58,5 @@ Via <a href="http://localhost:8080" target="_blank">localhost:8080</a> log je in
 ![image](https://github.com/r0998798/IT-Landscape/assets/159929811/48ed42c6-1fd4-4e4a-86ed-b8c7ecff7ab4)
 ## Kiezen van het thema
 Via het dashboard item "Appearance" kan je het thema selecteren voor de website. Ik heb in deze instantie een nieuw thema gedownload genaam "Vadan".<br>
-![image](https://github.com/r0998798/IT-Landscape/assets/159929811/c87dff76-3aa2-44a5-9355-079f873e1af0)
+![image](https://github.com/r0998798/IT-Landscape/assets/159929811/0edefe90-0c72-4b36-920a-7225489aee19)
+
