@@ -47,4 +47,4 @@ Vanuit de rootfolder van dit project (_waar de docker-compose.yml bestand staat_
 
 
 ## Wordpress website openen
-Om de website te openen, moet je de localhost openen via de poort die werd toegewezen in de docker-compose.yml bestand, in dit voorbeeld maken we gebruik van 8080. Dit schrijven we dan als [localhost:8080](www.localhost:8080)
+Om de website te openen, moet je de localhost openen via de poort die werd toegewezen in de docker-compose.yml bestand, in dit voorbeeld maken we gebruik van 8080. Dit schrijven we dan als <a href="http://localhost:8080">localhost:8080</a>
