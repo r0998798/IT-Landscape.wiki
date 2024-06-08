@@ -1,3 +1,4 @@
+# Uitleg
 <strong>Relationele DB</strong> = een database die is gestructureerd is door middle van tabellen en verbindingen tussen rows.<br>
 <strong>NOSQL</strong> = niet opgebouwd zoals sql maar op een andere apparte manieren zoals de volgende modellen;
 <ul>
@@ -14,3 +15,4 @@
 
 <strong></strong>Normalisation </strong>vs **denormalization**<br>
 _Normalisation is de database instellen om gebruik te maken van een gestructureerde database, terwijl denormalisation wordt ingesteld om zich te richten op de performance_
+# Opzetten MongoDB databank
