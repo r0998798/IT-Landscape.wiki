@@ -5,7 +5,8 @@ Ik heb voor WordPress gekozen omdat het makkelijk te gebruiken is en er een onli
 2.	Maak een docker-compose.yml bestand aan
 [Meer info](https://hub.docker.com/_/wordpress )
 
-```version: '3.1'
+```
+version: '3.1'
 
 services:
 
