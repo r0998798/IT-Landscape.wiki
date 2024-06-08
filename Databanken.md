@@ -20,25 +20,22 @@ _Normalisation is de database instellen om gebruik te maken van een gestructuree
 Maak een mapje aan waar het project in zal worden opgeslagen
 Maak een docker-compose.yml bestand aan [Meer info](https://hub.docker.com/_/mongo)
 ```
-version: '3.1'
-
+version: '3'
 services:
-
-  mongo:
-    image: mongo
-    restart: always
+  myapplication:
+    image: mongodb/mongodb-community-server:6.0-ubi8
     environment:
-      MONGO_INITDB_ROOT_USERNAME: root
-      MONGO_INITDB_ROOT_PASSWORD: example
-
-  mongo-express:
-    image: mongo-express
-    restart: always
-    ports:
-      - 8081:8081
+      - CONN_STR=mongodb://user:pass@mongodb
+    command: '/bin/bash -c "sleep 5; mongosh $$CONN_STR --eval \"show dbs;\""'
+    depends_on:
+      - mongodb
+  mongodb:
+    image: mongodb/mongodb-community-server:6.0-ubi8
     environment:
-      ME_CONFIG_MONGODB_ADMINUSERNAME: root
-      ME_CONFIG_MONGODB_ADMINPASSWORD: example
-      ME_CONFIG_MONGODB_URL: mongodb://root:example@mongo:27017/
-      ME_CONFIG_BASICAUTH: false
+      - MONGO_INITDB_ROOT_USERNAME=user
+      - MONGO_INITDB_ROOT_PASSWORD=pass
+    volumes:
+      - type: bind
+        source: ./data
+        target: /data/db
 ```
