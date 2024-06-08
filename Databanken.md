@@ -16,3 +16,29 @@
 <strong></strong>Normalisation </strong>vs **denormalization**<br>
 _Normalisation is de database instellen om gebruik te maken van een gestructureerde database, terwijl denormalisation wordt ingesteld om zich te richten op de performance_
 # Opzetten MongoDB databank
+## Aanmaken docker-compose.yml bestand
+Maak een mapje aan waar het project in zal worden opgeslagen
+Maak een docker-compose.yml bestand aan [Meer info](https://hub.docker.com/_/mongo)
+```
+version: '3.1'
+
+services:
+
+  mongo:
+    image: mongo
+    restart: always
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: root
+      MONGO_INITDB_ROOT_PASSWORD: example
+
+  mongo-express:
+    image: mongo-express
+    restart: always
+    ports:
+      - 8081:8081
+    environment:
+      ME_CONFIG_MONGODB_ADMINUSERNAME: root
+      ME_CONFIG_MONGODB_ADMINPASSWORD: example
+      ME_CONFIG_MONGODB_URL: mongodb://root:example@mongo:27017/
+      ME_CONFIG_BASICAUTH: false
+```
