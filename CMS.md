@@ -62,4 +62,7 @@ Via het dashboard item "Appearance" kan je het thema selecteren voor de website.
 ## Het aanpassen van de website:
 Nu dat je bent ingelogd, kan je via <a href="http://localhost:8080" target="_blank">localhost:8080</a> de website zien. Als je links vanboven klikt op "Edit website" kan je makkelijk door het klikken en slepen heel de pagina aanpassen naar jouw wensen <br>
 ![Screenshot 2024-06-08 185729](https://github.com/r0998798/IT-Landscape/assets/159929811/6c4ebadb-3873-4afc-b113-f0f7c6bcb877)
+## Eindresultaat:
+![image](https://github.com/r0998798/IT-Landscape/assets/159929811/1349a92c-1ef6-4df6-883a-a84d3cada173)
+
 
